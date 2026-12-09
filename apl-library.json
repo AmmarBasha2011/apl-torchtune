@@ -1,18 +1,19 @@
 {
-  "name": "torchtune",
-  "version": "1.0.0",
-  "title": "مكتبة torchtune للغة APL",
-  "description": "الضبط الدقيق لنماذج PyTorch اللغوية. كلمات عربية للغة APL تلف حزمة torchtune.",
-  "entry": "torchtune_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "torchtune"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "torchtune"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-torchtune"
+ "name": "torchtune",
+ "version": "1.0.0",
+ "title": "مكتبة torchtune للغة APL",
+ "description": "الضبط الدقيق لنماذج PyTorch اللغوية. كلمات عربية للغة APL تلف حزمة torchtune.",
+ "entry": "torchtune_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "torchtune"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "torchtune"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-torchtune",
+ "package": "torchtune"
 }
