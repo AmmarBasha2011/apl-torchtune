@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة torchtune للغة APL
 
 الضبط الدقيق لنماذج PyTorch اللغوية. كلمات عربية للغة APL تلف حزمة Python الحقيقية `torchtune`.
